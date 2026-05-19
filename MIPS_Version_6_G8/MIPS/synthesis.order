@@ -1,0 +1,24 @@
+i<>.\src\FullAdder.vhd
+i<>.\src\Adder.vhd
+i<>.\src\ALU.vhd
+i<>.\src\TstBench.vhd
+i<>.\src\mux5.vhd
+i<>C:\Users\Mohammad Prince\Desktop\drive-download-20251114T174035Z-1-001\sign_extender.vhd
+i<>.\src\Mux5.vhd
+i<>.\src\mux32.vhd
+i<>.\src\Shifter.vhd
+i<>.\src\Ins_Mem.vhd
+i<>.\src\RegFile.vhd
+i<>.\src\TstBench_Resg.vhd
+i<>.\src\ConUnit.vhd
+i<>.\src\dataMem.vhd
+i<>.\src\PC.vhd
+i<>.\src\IF_ID_StateRegister.vhd
+i<>.\src\ID_EX_StateRegister.vhd
+i<>.\src\Ex_MEM_StateRegister.vhd
+i<>.\src\MEM_WB_StateRegister.vhd
+i<>.\src\MIPS_Pipeline_Top.vhd
+i<>.\src\Hazard_Unit.vhd
+i<>.\src\Forwarding_Unit.vhd
+i<>.\src\mux32_4to1.vhd
+i<>.\src\SignExtender.vhd

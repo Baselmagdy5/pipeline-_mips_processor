@@ -1,0 +1,1 @@
+-w -d D:/MIPS_G3/MIPS_G3/MIPS_Version_6/MIPS/compile -s D:/MIPS_G3/MIPS_G3/MIPS_Version_6/library.cfg -j D:/MIPS_G3/MIPS_G3/MIPS_Version_6/MIPS/projlib.cfg -work MIPS -O3 -e 100 -work MIPS -2002 D:/MIPS_G3/MIPS_G3/MIPS_Version_6/MIPS/src/Ins_Mem.vhd 

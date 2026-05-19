@@ -1,0 +1,125 @@
+<config>
+    <version>
+        3.1
+    </version>
+    <comment>
+    </comment>
+    <databases>
+        <database id="">*virtual*</database>
+        <database id="30f6ef086a389d4d0b6a9ea058020b00">g8test.asdb</database>
+    </databases>
+    <regionsvisible/>
+    <gridshown/>
+    <signallists>
+        <signallist id="0">
+        <signal>/MIPS_Pipeline_Top/clk</signal>
+        <signal>/MIPS_Pipeline_Top/rst</signal>
+        <signal>/MIPS_Pipeline_Top/pc</signal>
+        <signal>/MIPS_Pipeline_Top/pc_next</signal>
+        <signal>/MIPS_Pipeline_Top/pc_plus4</signal>
+        <signal>/MIPS_Pipeline_Top/instruction</signal>
+        <signal>/MIPS_Pipeline_Top/instr_ifid</signal>
+        <signal>/MIPS_Pipeline_Top/pc4_ifid</signal>
+        <signal>/MIPS_Pipeline_Top/rs_id</signal>
+        <signal>/MIPS_Pipeline_Top/rt_id</signal>
+        <signal>/MIPS_Pipeline_Top/rd_id</signal>
+        <signal>/MIPS_Pipeline_Top/imm_id</signal>
+        <signal>/MIPS_Pipeline_Top/imm_ext</signal>
+        <signal>/MIPS_Pipeline_Top/read_data1</signal>
+        <signal>/MIPS_Pipeline_Top/read_data2</signal>
+        <signal>/MIPS_Pipeline_Top/imm_shifted</signal>
+        <signal>/MIPS_Pipeline_Top/reg_dst</signal>
+        <signal>/MIPS_Pipeline_Top/alu_src</signal>
+        <signal>/MIPS_Pipeline_Top/mem_to_reg</signal>
+        <signal>/MIPS_Pipeline_Top/reg_write</signal>
+        <signal>/MIPS_Pipeline_Top/mem_read</signal>
+        <signal>/MIPS_Pipeline_Top/mem_write</signal>
+        <signal>/MIPS_Pipeline_Top/branch</signal>
+        <signal>/MIPS_Pipeline_Top/bne</signal>
+        <signal>/MIPS_Pipeline_Top/jump</signal>
+        <signal>/MIPS_Pipeline_Top/alu_op</signal>
+        <signal>/MIPS_Pipeline_Top/branch_equal</signal>
+        <signal>/MIPS_Pipeline_Top/branch_taken</signal>
+        <signal>/MIPS_Pipeline_Top/branch_target_id</signal>
+        <signal>/MIPS_Pipeline_Top/jump_target_id</signal>
+        <signal>/MIPS_Pipeline_Top/jump_addr_shifted</signal>
+        <signal>/MIPS_Pipeline_Top/reg_dst_mux</signal>
+        <signal>/MIPS_Pipeline_Top/alu_src_mux</signal>
+        <signal>/MIPS_Pipeline_Top/mem_to_reg_mux</signal>
+        <signal>/MIPS_Pipeline_Top/reg_write_mux</signal>
+        <signal>/MIPS_Pipeline_Top/mem_read_mux</signal>
+        <signal>/MIPS_Pipeline_Top/mem_write_mux</signal>
+        <signal>/MIPS_Pipeline_Top/alu_op_mux</signal>
+        <signal>/MIPS_Pipeline_Top/reg_dst_idex</signal>
+        <signal>/MIPS_Pipeline_Top/alu_src_idex</signal>
+        <signal>/MIPS_Pipeline_Top/alu_op_idex</signal>
+        <signal>/MIPS_Pipeline_Top/mem_read_idex</signal>
+        <signal>/MIPS_Pipeline_Top/mem_write_idex</signal>
+        <signal>/MIPS_Pipeline_Top/mem_to_reg_idex</signal>
+        <signal>/MIPS_Pipeline_Top/reg_write_idex</signal>
+        <signal>/MIPS_Pipeline_Top/read_data1_idex</signal>
+        <signal>/MIPS_Pipeline_Top/read_data2_idex</signal>
+        <signal>/MIPS_Pipeline_Top/imm_ext_idex</signal>
+        <signal>/MIPS_Pipeline_Top/rt_idex</signal>
+        <signal>/MIPS_Pipeline_Top/rd_idex</signal>
+        <signal>/MIPS_Pipeline_Top/rs_idex</signal>
+        <signal>/MIPS_Pipeline_Top/alu_result</signal>
+        <signal>/MIPS_Pipeline_Top/alu_control</signal>
+        <signal>/MIPS_Pipeline_Top/zero_ex</signal>
+        <signal>/MIPS_Pipeline_Top/ForwardA</signal>
+        <signal>/MIPS_Pipeline_Top/ForwardB</signal>
+        <signal>/MIPS_Pipeline_Top/alu_operand1_forwarded</signal>
+        <signal>/MIPS_Pipeline_Top/alu_operand2</signal>
+        <signal>/MIPS_Pipeline_Top/alu_operand2_final</signal>
+        <signal>/MIPS_Pipeline_Top/write_reg_ex</signal>
+        <signal>/MIPS_Pipeline_Top/mem_read_exmem</signal>
+        <signal>/MIPS_Pipeline_Top/mem_write_exmem</signal>
+        <signal>/MIPS_Pipeline_Top/mem_to_reg_exmem</signal>
+        <signal>/MIPS_Pipeline_Top/reg_write_exmem</signal>
+        <signal>/MIPS_Pipeline_Top/alu_result_exmem</signal>
+        <signal>/MIPS_Pipeline_Top/write_data_exmem</signal>
+        <signal>/MIPS_Pipeline_Top/write_reg_exmem</signal>
+        <signal>/MIPS_Pipeline_Top/mem_data_read</signal>
+        <signal>/MIPS_Pipeline_Top/reg_write_memwb</signal>
+        <signal>/MIPS_Pipeline_Top/mem_to_reg_memwb</signal>
+        <signal>/MIPS_Pipeline_Top/read_data_memwb</signal>
+        <signal>/MIPS_Pipeline_Top/alu_result_memwb</signal>
+        <signal>/MIPS_Pipeline_Top/write_reg_memwb</signal>
+        <signal>/MIPS_Pipeline_Top/write_back_data</signal>
+        <signal>/MIPS_Pipeline_Top/pc_write</signal>
+        <signal>/MIPS_Pipeline_Top/enable_ifid</signal>
+        <signal>/MIPS_Pipeline_Top/insert_nop</signal>
+        <signal>/MIPS_Pipeline_Top/flush_ifid</signal>
+        <signal>/MIPS_Pipeline_Top/enable_idex</signal>
+        <signal>/MIPS_Pipeline_Top/enable_exmem</signal>
+        <signal>/MIPS_Pipeline_Top/enable_memwb</signal>
+        </signallist>
+    </signallists>
+    <timebases>
+        <timebase id="0">
+            <time start_time="0" end_time="88" />
+        </timebase>
+    </timebases>
+    <prefbases>
+        <prefbase id="0" >
+        </prefbase>
+    </prefbases>
+    <bookmarkbases>
+        <bookmarks id="0">
+        </bookmarks>
+    </bookmarkbases>
+    <cursorbases>
+        <cursors id="0">
+            <cursor value="179" label="Cursor 1" locked="0" />
+        </cursors>
+    </cursorbases>
+    <measurementbases>
+    </measurementbases>
+    <commentbases>
+        <comments id="0">
+        </comments>
+    </commentbases>
+    <views>
+        <view signallist="0" propertybase="0" prefbase="0" type="1" bookmarks="0" cursors="0" measurements="-1" comments="-1" />
+    </views>
+</config>

@@ -1,0 +1,104 @@
+[Project]
+Current Flow=Multivendor
+VCS=0
+version=4
+Current Config=compile
+[Configurations]
+compile=MIPS
+[Library]
+MIPS=.\MIPS\MIPS.lib
+[$LibMap$]
+MIPS=.
+Active_lib=
+[Settings]
+FLOW_TYPE=HDL
+LANGUAGE=VHDL
+REFRESH_FLOW=1
+FLOWTOOLS=ONLY_IMPL
+ON_SERVERFARM_SYNTH=0
+ON_SERVERFARM_IMPL=0
+ON_SERVERFARM_SIM=0
+NoTimingChecks=0
+NoTchkMsg=0
+EnableXtrace=0
+ENABLE_ADV_DATAFLOW=0
+SplitNetVectors=0
+disable_toggle_notifier_registers=0
+RetvalMemorySize=32
+StackMemorySize=32
+resolution=Auto
+VsimAdditionalOptions=
+delta_iterations_limit=5000
+DisableIEEEWarnings=0
+fileopenfolder=C:\Users\Youssef\Desktop
+[IMPLEMENTATION]
+UCF=
+[Files]
+/FullAdder.vhd=-1
+/Adder.vhd=-1
+/A.LUControl.vhd=-1
+/ALU.vhd=-1
+/mux5.vhd=-1
+/mux32.vhd=-1
+/Shifter.vhd=-1
+/Ins_Mem.vhd=-1
+/RegFile.vhd=-1
+/ConUnit.vhd=-1
+/dataMem.vhd=-1
+/PC.vhd=-1
+/IF_ID_StateRegister.vhd=-1
+/ID_EX_StateRegister.vhd=-1
+/Ex_MEM_StateRegister.vhd=-1
+/MEM_WB_StateRegister.vhd=-1
+/MIPS_Pipeline_Top.vhd=-1
+/Hazard_Unit.vhd=-1
+/Forwarding_Unit.vhd=-1
+/mux32_4to1.vhd=-1
+/Last_Test.asdb=-1
+/Last_Test.awc=-1
+/SignExtender.vhd=-1
+/g8test.asdb=-1
+/g8test.awc=-1
+[Files.Data]
+.\src\FullAdder.vhd=VHDL Source Code
+.\src\Adder.vhd=VHDL Source Code
+.\src\A.LUControl.vhd=VHDL Source Code
+.\src\ALU.vhd=VHDL Source Code
+.\src\mux5.vhd=VHDL Source Code
+.\src\mux32.vhd=VHDL Source Code
+.\src\Shifter.vhd=VHDL Source Code
+.\src\Ins_Mem.vhd=VHDL Source Code
+.\src\RegFile.vhd=VHDL Source Code
+.\src\ConUnit.vhd=VHDL Source Code
+.\src\dataMem.vhd=VHDL Source Code
+.\src\PC.vhd=VHDL Source Code
+.\src\IF_ID_StateRegister.vhd=VHDL Source Code
+.\src\ID_EX_StateRegister.vhd=VHDL Source Code
+.\src\Ex_MEM_StateRegister.vhd=VHDL Source Code
+.\src\MEM_WB_StateRegister.vhd=VHDL Source Code
+.\src\MIPS_Pipeline_Top.vhd=VHDL Source Code
+.\src\Hazard_Unit.vhd=VHDL Source Code
+.\src\Forwarding_Unit.vhd=VHDL Source Code
+.\src\mux32_4to1.vhd=VHDL Source Code
+.\src\Last_Test.asdb=Accelerated Waveform File
+.\src\Last_Test.awc=Accelerated Waveform Configuration
+.\src\SignExtender.vhd=VHDL Source Code
+.\src\g8test.asdb=Accelerated Waveform File
+.\src\g8test.awc=Accelerated Waveform Configuration
+[vhdl]
+relax_lrm_requirements=0
+vital/disable_message=0
+vital/acceleration=1
+UnboundError=0
+vital/ignore_glitches=0
+vital/debug_message_level=Default
+assertion/note/ignore=0
+assertion/error/ignore=0
+assertion/failure/ignore=0
+assertion/warning/ignore=0
+assertion/break_severity=3
+assertion/builtin/break_severity=3
+[HierarchyViewer]
+HierarchyInformation=mips_pipeline_top|behavioral|0
+ShowHide=ShowTopLevel
+Selected=

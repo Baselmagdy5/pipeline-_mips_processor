@@ -1,0 +1,50 @@
+Active-HDL 15.0.261.9132 2026-05-18 21:05:54
+
+Elaboration top modules:
+Architecture                  Behavioral(MIPS_Pipeline_Top)
+
+
+-------------------------------------------------------------------------------------------------------
+Entity            | Architecture    | Library | Info | Compiler Version          | Compilation Options
+-------------------------------------------------------------------------------------------------------
+MIPS_Pipeline_Top | Behavioral      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+program_counter   | rtl             | mips    |      | 15.0.261.9132 (Windows64) | -O3
+Adder             | Adder_Arch      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+InstructionMemory | Behavioral      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+IF_ID             | Behavioral      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+MIPS_Control_Unit | Behavioral      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+RegisterFile      | Behavioral      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+sign_extend       | main            | mips    |      | 15.0.261.9132 (Windows64) | -O3
+shifter_2         | main            | mips    |      | 15.0.261.9132 (Windows64) | -O3
+Hazard_Unit       | Behavioral      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+Forwarding_Unit   | Behavioral      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+ID_EX             | Behavioral      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+mux32_4to1        | dataflow        | mips    |      | 15.0.261.9132 (Windows64) | -O3
+mux32             | main            | mips    |      | 15.0.261.9132 (Windows64) | -O3
+ALUControl        | ALUControl_Arch | mips    |      | 15.0.261.9132 (Windows64) | -O3
+ALU               | ALU_Arch        | mips    |      | 15.0.261.9132 (Windows64) | -O3
+mux5              | main            | mips    |      | 15.0.261.9132 (Windows64) | -O3
+EX_MEM            | Behavioral      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+data_memory       | rtl             | mips    |      | 15.0.261.9132 (Windows64) | -O3
+MEM_WB            | Behavioral      | mips    |      | 15.0.261.9132 (Windows64) | -O3
+FullAdder         | FullAdder_Arch  | mips    |      | 15.0.261.9132 (Windows64) | -O3
+-------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------
+VHDL Package                        | Library | Info | Compiler Version          | Compilation Options
+-------------------------------------------------------------------------------------------------------
+standard                            | std     |      |                           | <unavailable>
+TEXTIO                              | std     |      | 15.0.261.9132 (Windows64) |  -2019
+std_logic_1164                      | ieee    |      | 15.0.261.9132 (Windows64) |  -2008
+NUMERIC_STD                         | ieee    |      | 15.0.261.9132 (Windows64) |  -2008
+std_logic_arith                     | ieee    |      | 15.0.261.9132 (Windows64) | <unavailable>
+STD_LOGIC_UNSIGNED                  | ieee    |      | 15.0.261.9132 (Windows64) | <unavailable>
+-------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------
+Library                             | Comment
+-------------------------------------------------------------------------------------------------------
+ieee                                | Standard IEEE packages library
+mips                                | None
+std                                 | Standard VHDL library
+-------------------------------------------------------------------------------------------------------
